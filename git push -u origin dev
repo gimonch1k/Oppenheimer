@@ -1,0 +1,11 @@
+[33mcommit 5fde4c6db4042f01a9e96256430f4b549f9fb1a1[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mdev[m[33m)[m
+Author: Dmytro <dimaplyakin2007@gmail.com>
+Date:   Sat Oct 18 17:33:36 2025 +0300
+
+    change bg_color form button
+
+[33mcommit 56c485f33590e90d6e16e120277af49883f0aba2[m[33m ([m[1;31morigin/master[m[33m, [m[1;31morigin/dev[m[33m, [m[1;32mmaster[m[33m)[m
+Author: Dmytro <dimaplyakin2007@gmail.com>
+Date:   Sat Oct 18 17:18:33 2025 +0300
+
+    initial commit
