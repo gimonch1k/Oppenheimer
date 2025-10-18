@@ -1,0 +1,82 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto 0 auto;
+    background-color: rgb(255,228,181);
+    padding: 90px 15px 30px 15px;
+}
+
+.table {
+    background-color: rgb(65, 53, 53);
+}
+
+h1 {
+    text-align: center;
+    font-size: 35px;
+}
+
+
+/* навігація */
+nav {
+    background-color: #222;       
+    padding: 15px;
+    position: fixed;              
+    width: 100%;                 
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;      
+    gap: 100px;                 
+    }
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #ffcc00;               
+}
+    /* навігація */
+
+
+    /* Таблиця */
+table {
+    margin-top: 40px;
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+table th, table td {
+    border: 0.1px solid #b0812a;
+      padding: 50px;
+      text-align: center;
+    }
+
+table th {
+    background-color: #222;
+      color: white;
+    }
+
+ table tr:nth-child(even) {
+    background-color: #f9f9f9;
+    }
+
+table tr:hover {
+    background-color: #ebeff0;
+    }
+    /* Таблиця */
+
+.table__text {
+    margin-top: 20px;
+}

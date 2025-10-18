@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.title {
+  background-color: rgb(65, 53, 53);
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto 0 auto;
+  background-color: rgb(255, 228, 181);
+}
+
+.biography {
+  padding: 80px 25px 30px 25px;
+}
+
+.title__photo {
+  display: block;
+  margin: 20px auto 0 auto;
+}
+
+.title__name {
+  text-align: center;
+  font-size: 35px;
+}
+
+.biography__title {
+  font-size: 25px;
+  margin-top: 15px;
+}
+
+.biography__text {
+  margin-top: 10px;
+}
+
+.biography__cursive {
+  font-style: italic;
+}
+
+.biography__bold {
+  font-weight: 600;
+}
+
+.biography__list {
+  margin-left: 18px;
+}
+
+/* навігація */
+nav {
+  background-color: #222;
+  padding: 15px;
+  position: fixed;
+  width: 100%;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  color: #ffcc00;
+}
+/* навігація */
+
+.title__video {
+  margin: 20px auto 10px auto;
+  display: block;
+}
+
+.form {
+  .form__fieldset {
+    margin-top: 15px;
+    border: none;
+  }
+}
+
+.form__label {
+  display: block;
+}
+
+.form__label-mt {
+  margin-top: 10px;
+}
+
+.form__input {
+  width: 50%;
+  height: 30px;
+}
+.form__input:focus {
+  outline: 1px solid orange;
+  border: none;
+}
+
+.form__fieldset-flex {
+  display: flex;
+  gap: 20px;
+}
+
+.form__btn {
+  display: block;
+  margin: 0 auto;
+  width: 100px;
+  height: 35px;
+}
+.form__btn:hover {
+  background-color: pink;
+  border: 2px solid purple;
+  cursor: pointer;
+}
